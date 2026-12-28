@@ -61,7 +61,7 @@ Standardized benchmark comparing a sequential pure Python implementation against
    ```
 
 ---
-
+,
 ## Roadmap (Next Optimizations)
 * [ ] **Shared Memory Tiling (`__shared__`):** Implement block-level matrix tiling to minimize global VRAM bandwidth bottlenecks on larger matrices (`2048 × 2048+`).
 * [ ] **CUDA Events Profiling:** Add hardware-level `cudaEvent_t` telemetry to isolate kernel execution latency from Host-Device memory transfer overhead.
